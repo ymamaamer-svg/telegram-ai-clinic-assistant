@@ -26,12 +26,13 @@ Clinics receive the same questions about services and prices all day, while comp
 
 ![Workflow](workflow.jpg)
 
+## Demo
+<img src="demo1.jpg" width="300"> <img src="demo2.jpg" width="300"> <img src="demo3.jpg" width="300"> <img src="demo4.jpg" width="300">
 ## Tech stack
 
 n8n · OpenAI (gpt-4o-mini) · Telegram Bot API · Supabase · Google Sheets · Gmail · n8n Data Tables
 
 ## Setup
-
 1. Import `workflow.json` into n8n.
 2. Connect your Telegram, OpenAI, Supabase, Google Sheets and Gmail credentials.
 3. Create the Supabase tables: `customer`, `conversations`, `message`, `escalations`.
